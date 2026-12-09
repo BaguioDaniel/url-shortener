@@ -1,0 +1,8 @@
+.aider*
+node_modules
+dist
+# NOTE: the root .env is intentionally committed. The assignment requires the app to
+# run with `docker compose up` straight from the repo, and it contains only local
+# development values. Never put real secrets in it.
+server/.env
+client/.env
