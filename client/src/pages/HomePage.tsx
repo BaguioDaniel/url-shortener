@@ -29,10 +29,14 @@ function HomePage() {
   return (
     <Layout>
       <section className="mb-8 text-center">
-        <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">Shorten a long link</h1>
-        <p className="mt-2 text-slate-400">
-          Create short, shareable links with optional expiration and campaign tracking.
+        <h1 className="text-3xl font-bold tracking-tight sm:text-5xl">
+          Long links, <span className="text-indigo-400">snipped.</span>
+        </h1>
+        <p className="mx-auto mt-3 max-w-xl text-slate-400">
+          Turn any messy URL into a clean link people actually click. Every link comes with a QR
+          code and click stats, and you can set an expiry date or add campaign tags.
         </p>
+        <p className="mt-3 text-sm text-slate-500">No sign-up. Paste a link and go.</p>
       </section>
 
       <div className="space-y-6">

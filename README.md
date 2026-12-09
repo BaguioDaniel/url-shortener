@@ -1,4 +1,4 @@
-# URL Shortener
+# Snip: URL Shortener
 
 A micro web app for creating short links with optional custom slugs, expiration dates, UTM
 campaign parameters and click analytics. It's built on the RFF take-home boilerplate (Express +

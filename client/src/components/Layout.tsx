@@ -8,7 +8,8 @@ function Layout({ children }: { children: ReactNode }) {
         <div className="mx-auto flex max-w-4xl items-center justify-between px-4 py-4">
           <Link to="/" className="flex items-center gap-2 text-lg font-bold">
             <span className="rounded-md bg-indigo-600 px-1.5 py-0.5 text-sm">↗</span>
-            URL Shortener
+            Snip
+            <span className="text-sm font-normal text-slate-500">URL Shortener</span>
           </Link>
         </div>
       </header>

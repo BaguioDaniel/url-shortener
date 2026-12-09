@@ -25,7 +25,7 @@ export function createApp(db: Knex) {
   app.use(express.json({ limit: "10kb" }));
 
   app.get("/", (_req, res) => {
-    res.json({ name: "URL Shortener API", docs: "See README.md for endpoints" });
+    res.json({ name: "Snip URL Shortener API", docs: "See README.md for endpoints" });
   });
 
   app.get("/api/health", async (_req, res) => {
